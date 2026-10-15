@@ -2,6 +2,10 @@
 
 ## Ongoing Projects
 
+<br>
+
+## Completed Projects
+
 * ### 2026.03 ~ 2026.06
    
    | [STM32 based Flight-Controller](https://graduationproject-team3-avionics.github.io/) |
@@ -11,9 +15,6 @@
    | [Additional Flight Test Video (First Hovering Test)](https://www.youtube.com/watch?v=hMPfNmHKhVM) |
 
 <br>
-<br>
-
-## Completed Projects
 
 * ### 2026.01 ~ 2026.02
    
