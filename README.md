@@ -2,6 +2,14 @@
 
 ## Ongoing Projects
 
+* ### 2026.12 ~ Present
+
+  | [SteerLink](https://github.com/imhyeonwoo/steerlink) |
+  | :------------------------------------------------- |
+  | **Personal Project:** Smartphone-based Wireless Racing Controller |
+  | **Goal:** Transform a smartphone into a motion-based racing controller using web technologies and real-time wireless communication. |
+  | <a href="https://github.com/imhyeonwoo/steerlink"><img src="assests/SteerLink/steerlink-logo.png" width="500" alt="SteerLink" /></a> |
+
 <br>
 
 ## Completed Projects
