@@ -8,7 +8,7 @@
   | :--- |
   | **Personal Project:** Smartphone-based Wireless Racing Controller |
   | **Goal:** Real-time motion-based control for racing simulators |
-  | <div align="center"><a href="https://github.com/imhyeonwoo/steerlink"><img src="assests/SteerLink/steerlink-logo.png" width="600" alt="SteerLink" /></a></div> |
+  | <div align="center"><a href="https://github.com/imhyeonwoo/steerlink"><img src="assests/SteerLink/steerlink-logo.png" width="400" align="middle" alt="SteerLink" /></a>&nbsp;&nbsp;<a href="https://www.youtube.com/shorts/yzJeg_aE8uA"><img src="https://img.youtube.com/vi/yzJeg_aE8uA/hqdefault.jpg" width="260" align="middle" alt="SteerLink Demo" /></a></div> |
 
 <br>
 
